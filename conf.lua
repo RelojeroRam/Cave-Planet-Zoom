@@ -5,7 +5,7 @@
 -- ============================================================
 
 local CONFIG = {
-    titulo          = "Marte: Colonia Roja",
+    titulo          = "Cave Planet Zoom",
     ancho_ventana   = 640,
     alto_ventana    = 480,
     ancho_interno   = 320,
